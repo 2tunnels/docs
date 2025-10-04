@@ -384,7 +384,7 @@ Batch and Bulk Operations
       { insertOne: { document: { name: "Alice", age: 30 } } },
       { updateOne: { filter: { name: "Bob" }, update: { $set: { age: 25 } } } },
       { deleteOne: { filter: { name: "Charlie" } } }
-   ], ordered: false)
+   ], { ordered: false })
 
 
 Delete
